@@ -40,8 +40,6 @@ const TALKS = [
     links: ['publicsector.ethereum.foundation', 'epic@ethereum.org'] },
   { id: 'KNHlogU2lN4', duration: 453, title: "Lessons learned shipping proof of personhood on Taiwan's citizen digital certificate",
     links: ['github.com/ethereum/openac-taiwan-citizen-digital-certificate-web-example', 'publicsector.ethereum.foundation', 'epic@ethereum.org'] },
-  { id: '0ziKiYwhJHk', duration: 959, title: 'Mopro: Make Client-side Proving on Mobile Easy | Devcon SEA',
-    links: ['github.com/zkmopro/mopro'] },
   { id: 'Zhm46eM58xM', duration: 2778, title: 'Evaluating Client-Side Proving Systems',
     links: ['ethproofs.org'] },
   { id: 'QgG5l2SST_E', duration: 1538, title: 'Your RPC provider sees too much: a standard for anonymized wallet reads',
